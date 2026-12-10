@@ -7,7 +7,7 @@
 > **Стек:** Java 17 • IntelliJ IDEA • JUnit 5  
 
 > **Полезные материалы перед стартом:**  
-> * Подробная теория и видеоинструкция по подключению JUnit 5 в IntelliJ IDEA: **[Урок 11. Unit-тесты](https://github.com)**  
+> * Подробная теория и видеоинструкция по подключению JUnit 5 в IntelliJ IDEA: **[Урок 11. Unit-тесты](https://github.com/RuslanRinatovich/JavaTasks/blob/main/LESSONS/LESSON11.MD)**  
 > * Шаблон отчёта для Модуля 11: **[Скачать Shablon_Otcheta.docx](./Shablon_Otcheta.docx)**
 
 ---
@@ -118,7 +118,7 @@ public class DataSanitizerUtil {
 
 ### 3.1. Подключение JUnit 5 (если проект без Maven/Gradle)
 
-> Подробная пошаговая инструкция со скриншотами доступна в **[Уроке 11. Unit-тесты (раздел «Подключение библиотеки JUnit»)](https://github.com)**.
+> Подробная пошаговая инструкция со скриншотами доступна в **[Уроке 11. Unit-тесты (раздел «Подключение библиотеки JUnit»)](https://github.com/RuslanRinatovich/JavaTasks/blob/main/LESSONS/LESSON11.MD)**.
 
 Краткий порядок подключения в офлайн/онлайн режиме IntelliJ IDEA:
 1. Создайте в корне проекта папку `test` → правый клик по ней → **Mark Directory as → Test Sources Root**.
